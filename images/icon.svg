@@ -1,0 +1,37 @@
+<svg width="128" height="128" viewBox="0 0 128 128" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- 渐变背景 -->
+  <defs>
+    <linearGradient id="bgGradient" x1="0" y1="0" x2="128" y2="128">
+      <stop offset="0%" stop-color="#4096FF"/>
+      <stop offset="100%" stop-color="#1677FF"/>
+    </linearGradient>
+    
+    <!-- 电路图案 -->
+    <pattern id="circuitPattern" x="0" y="0" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M5 20h30M20 5v30M35 15h-5v10h5" stroke="white" stroke-opacity="0.1" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <!-- 背景 -->
+  <rect width="128" height="128" rx="24" fill="url(#bgGradient)"/>
+  <rect width="128" height="128" rx="24" fill="url(#circuitPattern)"/>
+
+  <!-- 大脑轮廓 -->
+  <path d="M64 24C42 24 28 42 28 58C28 74 42 88 64 88C86 88 100 74 100 58C100 42 86 24 64 24Z" 
+        fill="white" fill-opacity="0.9"/>
+
+  <!-- 电路连接点 -->
+  <circle cx="45" cy="50" r="3" fill="#1677FF"/>
+  <circle cx="83" cy="50" r="3" fill="#1677FF"/>
+  <circle cx="64" cy="75" r="3" fill="#1677FF"/>
+
+  <!-- 连接线 -->
+  <path d="M45 50L64 75L83 50" stroke="#1677FF" stroke-width="2"/>
+
+  <!-- AI文字 -->
+  <text x="64" y="104" text-anchor="middle" fill="white" font-size="16" font-weight="bold" font-family="Arial">AI Resume</text>
+
+  <!-- 发光效果 -->
+  <circle cx="64" cy="58" r="40" stroke="white" stroke-opacity="0.2" stroke-width="2"/>
+  <circle cx="64" cy="58" r="45" stroke="white" stroke-opacity="0.1" stroke-width="2"/>
+</svg> 
